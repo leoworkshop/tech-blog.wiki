@@ -1,0 +1,72 @@
+* mage not foundエラー対応
+
+環境：macOS 10.13
+
+問題：macを再起動したら、PHPは動けない。
+=php -v= 
+
+dyld: Library not loaded: /usr/local/opt/openssl/lib/libcrypto.1.0.0.dylib
+
+  Referenced from: /usr/local/opt/php@7.1/bin/php
+
+  Reason: image not found
+
+
+** バージョンを１７．４に上げる
+
+HomebrewがHomebrew/phpをdeprecated（廃止）したことが全ての原因だった。
+
+
+=$ brew install php@7.4=
+
+７．１とConfictするので、下記のような作業も必要です。
+
+=$  brew unlink php@7.1=
+
+Unlinking /usr/local/Cellar/php@7.1/7.1.25... 25 symlinks removed
+
+=$ brew link --overwrite php=
+
+Linking /usr/local/Cellar/php/7.4.12... 24 symlinks created
+
+=$ php -v=
+dyld: Library not loaded: /usr/local/opt/openssl/lib/libcrypto.1.0.0.dylib
+  Referenced from: /usr/local/opt/php@7.1/bin/php
+  Reason: image not found
+Abort trap: 6
+
+
+** 設定ファイル更新
+
+=vi ~/.bash_profile=
+
+export PATH=$HOME/.nodebrew/current/bin:$PATH
+
+export PATH=$PATH:/usr/local/mysql/bin
+
+export PATH="/usr/local/opt/php@**7.4**/bin:$PATH"
+
+export PATH="/usr/local/opt/php@**7.4**/bin:$PATH" export PATH="/usr/local/opt/php@**7.4**/bin:$PATH"
+
+export PATH="/usr/local/opt/php@**7.4**/bin:$PATH"
+
+export PATH="$HOME/.pyenv/shims:$PATH"
+
+バージョンを「７．１」→「７．４」に変更する。
+
+** .bash_profileの更新
+
+=source ~/.bash_profile=
+
+ターミナルを開き直して、PHPのバージョンを確認してみる。
+
+=$ php -v=
+
+PHP 7.4.12 (cli) (built: Oct 29 2020 18:30:49) ( NTS )
+
+Copyright (c) The PHP Group
+
+Zend Engine v3.4.0, Copyright (c) Zend Technologies
+
+    with Zend OPcache v7.4.12, Copyright (c), by Zend Technologies
+
