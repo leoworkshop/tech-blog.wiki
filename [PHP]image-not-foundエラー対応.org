@@ -1,4 +1,4 @@
-* mage not foundエラー対応
+* image not foundエラー対応
 
 環境：macOS 10.13
 
