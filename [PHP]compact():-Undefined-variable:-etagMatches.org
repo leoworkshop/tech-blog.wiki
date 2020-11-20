@@ -16,3 +16,29 @@ Macを再起動したら、PHP7.1は利用不可です。
 PHP7.4に上げて、CakePHPは起動できますが、画面上は「compact(): Undefined variable: etagMatches」エラーと表示されました。
 
 ** 解決方法
+
+cakePHPをv3.6.10 から　v3.9にバージョンアップします。
+
+#$ composer create-project --prefer-dist cakephp/app:^3.6.15 mumo#
+
+Warning from https://packagist.org: You are using an outdated version of Composer. Composer 2.0 is now available and you should upgrade. See 
+
+https://getcomposer.org/2
+
+Installing cakephp/app (3.9.0)
+
+  - Installing cakephp/app (3.9.0): Downloading (100%)         
+
+Created project in mumo
+
+Loading composer repositories with package information
+
+そのた　略
+
+#$ ./cake server -p 8000#
+
+確認したところ、起動時のWarningはクリアしました。
+
+http://localhost:8000
+
+で確認したところ、「Notice (8): compact()。。。」のエラーはなくなりました。
