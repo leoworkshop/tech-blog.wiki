@@ -16,12 +16,16 @@ Cake\Http\Exception\InvalidCsrfTokenException
 
 改修前
 
-=    $routes->registerMiddleware('csrf', new CsrfProtectionMiddleware([=
-=        'httpOnly' => true,=
-=    ]));=
+    $routes->registerMiddleware('csrf', new CsrfProtectionMiddleware([
+
+        'httpOnly' => true,
+
+    ]));
+
+    $routes->applyMiddleware('csrf');
 
 改修後
 
-=    $routes->registerMiddleware('csrf', new CsrfProtectionMiddleware([=
-=        'httpOnly' => *false*,=
-=    ]));=
+    上記ソースをコメントアウトにする。
+
+
