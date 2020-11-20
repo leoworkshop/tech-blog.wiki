@@ -1,0 +1,18 @@
+
+** エラー情報
+
+環境：
+
+CakePHP v3.6.10
+
+PHP 7.4.12 (cli) (built: Oct 29 2020 18:30:49) ( NTS )
+
+Notice (8): compact(): Undefined variable: etagMatches [CORE/src/Http/Response.php, line 2066]
+
+Notice (8): compact() [<a href='https://secure.php.net/function.compact'>function.compact</a>]: Undefined variable: timeMatches [CORE/src/Http/Response.php, line 2066]
+
+** 発生原因
+Macを再起動したら、PHP7.1は利用不可です。
+PHP7.4に上げて、CakePHPは起動できますが、画面上は「compact(): Undefined variable: etagMatches」エラーと表示されました。
+
+** 解決方法
