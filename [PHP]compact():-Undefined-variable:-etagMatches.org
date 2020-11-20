@@ -19,7 +19,7 @@ PHP7.4に上げて、CakePHPは起動できますが、画面上は「compact():
 
 cakePHPをv3.6.10 から　v3.9にバージョンアップします。
 
-#$ composer create-project --prefer-dist cakephp/app:^3.6.15 mumo#
+=$ composer create-project --prefer-dist cakephp/app:^3.6.15 mumo=
 
 Warning from https://packagist.org: You are using an outdated version of Composer. Composer 2.0 is now available and you should upgrade. See 
 
@@ -35,10 +35,10 @@ Loading composer repositories with package information
 
 そのた　略
 
-#$ ./cake server -p 8000#
+=$ ./cake server -p 8000=
 
 確認したところ、起動時のWarningはクリアしました。
 
-http://localhost:8000
+=http://localhost:8000=
 
 で確認したところ、「Notice (8): compact()。。。」のエラーはなくなりました。
