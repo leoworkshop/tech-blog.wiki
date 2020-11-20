@@ -1,0 +1,27 @@
+** 現象
+
+CakePHP3.12で開発したページを表示される時、下記のようなエラーが出ました。
+
+CSRF token mismatch.
+
+Cake\Http\Exception\InvalidCsrfTokenException
+
+
+** 対応策
+
+従来のファイルをすべて改修するのは無理ですので、退避策を考えます。
+
+
+/config/routes.php
+
+改修前
+
+=    $routes->registerMiddleware('csrf', new CsrfProtectionMiddleware([=
+=        'httpOnly' => true,=
+=    ]));=
+
+改修後
+
+=    $routes->registerMiddleware('csrf', new CsrfProtectionMiddleware([=
+=        'httpOnly' => *false*,=
+=    ]));=
