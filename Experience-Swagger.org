@@ -1,0 +1,9 @@
+* 導入
+
+API Blueprintで仕様書をを書くことが多いです。
+そのうち、Swaggerが世界標準になるかもしれません。
+
+# スタート
+
+https://github.com/swagger-api/swagger-core/wiki/Swagger-2.X---Getting-started
+
