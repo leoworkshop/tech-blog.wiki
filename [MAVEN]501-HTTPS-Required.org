@@ -15,6 +15,11 @@ More information at https://links.sonatype.com/central/501-https-required
 
 The Central Repository is Moving to HTTPS
 
+** Central 501 HTTPS Required
+
+https://support.sonatype.com/hc/en-us/articles/360041287334-Central-501-HTTPS-Required
+
+
 https://blog.sonatype.com/central-repository-moving-to-https
 
 
