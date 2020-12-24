@@ -56,3 +56,12 @@ JVM:          15.0.1 (Oracle Corporation 15.0.1+9)
 
 OS:           Mac OS X 10.13.6 x86_64
 
+
+=$ cd <your-project-directory>=
+
+=$ rm -r platforms  # -or- manually remove the directory=
+
+=$ cordova platform add <platform>  # ios, android, ...=
+
+
+
