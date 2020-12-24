@@ -64,4 +64,25 @@ OS:           Mac OS X 10.13.6 x86_64
 =$ cordova platform add <platform>  # ios, android, ...=
 
 
+** minSdkVersion 14 cannot be smaller than version 19
+*** 状況
+
+=$ cordova build android=
+
+
+*** エラー内容
+/project/mof/mof1.0/platforms/android/app/src/main/AndroidManifest.xml Error:
+
+	uses-sdk:minSdkVersion 14 cannot be smaller than version 19 declared in library [:CordovaLib] 
+/project/mof/mof1.0/platforms/android/CordovaLib/build/intermediates/library_manifest/debug/AndroidManifest.xml as the library might be using APIs not available in 14
+
+*** 対応内容
+
+=/project/mof/mof1.0/config.xml=
+
+  <preference name="android-minSdkVersion" value="14" />
+
+  ↓
+
+  <preference name="android-minSdkVersion" value="19" />
 
