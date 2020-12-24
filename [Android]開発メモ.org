@@ -18,6 +18,19 @@ in your path, or install Android Studio
 
 *** 対応方法
 
+=$ vim ~/.bash_profile=
+
+export ANDROID_HOME=~/Library/Android/sdk
+
+export ANDROID_SDK_ROOT=~/Library/Android/sdk
+
+export ANDROID_AVD_HOME=~/.android/avd
+
+~                                         
+
+=$ source ~/.bash_profile=
+
+
 
 =$ brew install gradle=
 
