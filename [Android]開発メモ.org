@@ -1,0 +1,19 @@
+* エラー対応
+** ANDROID_SDK_ROOT=undefined
+*** 状況
+
+=$ cordova run android=
+
+Checking Java JDK and Android SDK versions
+
+ANDROID_SDK_ROOT=undefined (recommended setting)
+
+ANDROID_HOME=/Users/jinghuizhen/Library/Android/sdk (DEPRECATED)
+
+Could not find an installed version of Gradle either in Android Studio,
+
+or on your system to install the gradle wrapper. Please include gradle 
+
+in your path, or install Android Studio
+
+*** 対応方法
