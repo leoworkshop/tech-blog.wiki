@@ -94,7 +94,7 @@ OS:           Mac OS X 10.13.6 x86_64
 
 ** 解決方法
 
-[[https://github.com/hikarizhen/resource/blob/main/phoneCap/php_header_error_resolve.png]]
+[[https://github.com/hikarizhen/resource/blob/main/phoneCap/php_header_error_resovle.png]]
 
 
 
