@@ -94,46 +94,7 @@ OS:           Mac OS X 10.13.6 x86_64
 
 ** 解決方法
 
-=function accessValidate() {=
-
-=    $header = getallheaders();=
-
-=}=
-
-function accessValidate() {
-
-        if (!function_exists('getallheaders')) 
-
-        { 
-            function getallheaders() 
-
-            { 
-
-            $headers = array (); 
-
-            foreach ($_SERVER as $name => $value)
- 
-            { 
-
-                if (substr($name, 0, 5) == 'HTTP_') 
-
-                { 
-
-                    $headers[str_replace(' ', '-', ucwords(strtolower(str_replace('_', ' ', substr($name, 5)))))] = $value; 
-
-                } 
-
-            } 
-
-            return $headers; 
-
-            } 
-
-        } 
-
-        $header = getallheaders();
-
-}
+[[https://github.com/hikarizhen/resource/blob/main/phoneCap/php_header_error_resolve.png]]
 
 
 
